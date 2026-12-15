@@ -1,2 +1,2 @@
 export { flask } from './flask.js';
-export { server } from './server.js';
+export { server } from './server-sdk.js';

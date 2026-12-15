@@ -1,2 +1,2 @@
-export { server } from './server.js';
+export { server } from './server-sdk.js';
 export { vanilla } from './vanilla.js';

@@ -1,8 +1,8 @@
 <script lang="ts">
-	import favicon from '$lib/assets/favicon.svg';
+	import favicon from '#lib/assets/favicon.svg';
 	import '@appwrite.io/pink-legacy';
 	import { Root } from '@appwrite.io/pink-svelte';
-	import themeDark from '$lib/theme-dark.json';
+	import themeDark from '#lib/theme-dark.json';
 
 	let { children } = $props();
 </script>

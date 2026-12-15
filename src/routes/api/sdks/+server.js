@@ -1,4 +1,4 @@
-import { SDK_OPTIONS } from '$lib/rules-generator.js';
+import { SDK_OPTIONS } from '#lib/rules-generator.js';
 import { json } from '@sveltejs/kit';
 
 export async function GET() {

@@ -1,5 +1,5 @@
 <script>
-	import { SDK_OPTIONS, generateRules } from '$lib/rules-generator';
+	import { SDK_OPTIONS, generateRules } from '#lib/rules-generator.js';
 	import {
 		Input,
 		Selector,
@@ -10,7 +10,7 @@
 		Code,
 		Empty
 	} from '@appwrite.io/pink-svelte';
-	import appwriteLogo from '$lib/assets/appwrite.svg';
+	import appwriteLogo from '#lib/assets/appwrite.svg';
 
 	let selectedSDK = 'javascript';
 	let selectedFramework = 'nextjs';
