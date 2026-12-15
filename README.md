@@ -38,7 +38,7 @@ A web application for generating comprehensive AGENTS.md files for Appwrite deve
 
 ### Prerequisites
 
-- Node.js 18+
+- Node.js 22.17+
 - pnpm
 
 ### Installation
