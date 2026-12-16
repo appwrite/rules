@@ -1,4 +1,4 @@
-import { generateRules, SDK_OPTIONS } from '$lib/rules-generator.js';
+import { generateRules, SDK_OPTIONS } from '#lib/rules-generator.js';
 import { json, text } from '@sveltejs/kit';
 
 // All available features
